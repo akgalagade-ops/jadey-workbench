@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Native cross-platform database workbench for PostgreSQL, MySQL, Redis, and MongoDB",
   "author": "Anthony Galagade <akgalagade@gmail.com>",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

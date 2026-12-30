@@ -3,6 +3,7 @@ name = "jadey-db-workbench"
 version = "0.1.0"
 description = "Cross-platform iOS & Windows database workbench for MySQL, PostgreSQL, Redis, and MongoDB"
 authors = ["Anthony Galagade <akgalagade@gmail.com>"]
+license = "MIT"
 edition = "2021"
 
 [lib]
